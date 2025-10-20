@@ -1,2 +1,2 @@
 # Hutabarat-shop
-website modern Hutabarat ahop
+website modern Hutabarat shop
